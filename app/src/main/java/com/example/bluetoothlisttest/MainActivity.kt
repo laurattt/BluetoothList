@@ -84,7 +84,6 @@ class MainActivity : AppCompatActivity() {
                 PackageManager.PERMISSION_GRANTED) {
                 updatePairedDevices()
             } else {
-                // Permís denegat
                 Toast.makeText(this, "Permiso necesario",
                     Toast.LENGTH_SHORT).show()
             }
